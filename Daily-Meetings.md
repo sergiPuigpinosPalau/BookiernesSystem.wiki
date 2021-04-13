@@ -2,9 +2,9 @@
 
 ## Sprint 1: 23/03/2021 - 13/04/2021
 
-Text d'exemple
+En aquesta reunió vam asignar al Tiberiu i al Sergi la pàgina de l'editor i iniciar sessió, respectivament.
 
 
-## Daily Meeting #2 24/03/2010
+## Sprint 2: 13/04/2021 - 02/05/2021
 
-Text d'exemple 2
+En aquesta reunió vam asignar al 
