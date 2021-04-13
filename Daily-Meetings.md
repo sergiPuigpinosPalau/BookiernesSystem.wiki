@@ -1,6 +1,6 @@
 # Log dels Daily Meetings
 
-## Daily Meeting #1 23/03/2010
+## Sprint 1: 23/03/2021 - 13/04/2021
 
 Text d'exemple
 
