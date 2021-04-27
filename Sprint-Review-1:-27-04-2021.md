@@ -2,8 +2,8 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Pàgines del lector |  S'han observat amb el client totes les pàgines del lector | Yes |
-| Pàgines del editor |  S'han observat amb el client totes les pàgines del editor | Yes |
+| Pàgines del escriptor |  S'han observat amb el client totes les pàgines del escriptor | Si |
+| Pàgines del editor |  S'han observat amb el client totes les pàgines del editor | Si |
 
 ## Burn-down Graph
 
