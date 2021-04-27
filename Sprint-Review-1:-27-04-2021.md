@@ -2,9 +2,8 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-|   |   |   [Yes/No] |
-| Overall Action 2 Title |  Task Description |  [Yes/No] |
-| Overall Action 3 Title |  Task Description |  [Yes/No] |
+| Pàgines del lector |  S'han observat amb el client totes les pàgines del lector | Yes |
+| Pàgines del editor |  S'han observat amb el client totes les pàgines del editor | Yes |
 
 ## Burn-down Graph
 
