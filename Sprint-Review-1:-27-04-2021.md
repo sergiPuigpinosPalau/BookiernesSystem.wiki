@@ -2,7 +2,7 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Overall Action 1 Title  | Task Description  |   [Yes/No] |
+| Añadir filtro  | Para el escritor estaría bien que en las tablas de los libros que se muestre cuantos días han pasado sin que tenga un editor asignado.  |   [Yes/No] |
 | Overall Action 2 Title |  Task Description |  [Yes/No] |
 | Overall Action 3 Title |  Task Description |  [Yes/No] |
 
