@@ -1,30 +1,13 @@
-
-| Assistant  | Role  |  
-|---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
-
 ## Retrospective Overview 
 
 | Team Member  | Issue Found  |  
 |---|---|
-| XXXXX  | Description of the identified issue in the team/management/development  |   
-| XXXXX |  Description of the identified issue in the team/management/development |  
-| XXXXX |  Description of the identified issue in the team/management/development |
+| Tiberiu  | Error en l'apartat de notificacions |   
+| Sergi |  La pàgina de detall del "Llibre a revisar" no funciona correctament |
 
 ## Restrospective Actions
 
 | Action  | Description |  
 |---|---|
-| Action 1  | Description of the action to overcome the identified issues  |   
-| Action 2 |  Description of the action to overcome the identified issues  |  
-| Action 3 |  Description of the action to overcome the identified issues  |
-
-## Next Sprint Team Organization
-
-| Assistant  | Role  |  
-|---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Action 1 | Revisar els fitxers relacionats amb les notificacions |   
+| Action 2 | Revisar els fitxers relacionats amb la pàgina de detall del llibre |  
