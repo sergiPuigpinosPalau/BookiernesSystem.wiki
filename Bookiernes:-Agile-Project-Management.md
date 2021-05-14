@@ -1,6 +1,6 @@
 # Sprint Planning
 
-[Sprint 1: 23/03/2021 - 13/04/2021](first_sprint_retrospective.md)
+[Sprint 1: 23/03/2021 - 13/04/2021](first_sprint_retrospective)
 
 Sprint 2: 14/04/2021 - 18/05/2021
 
