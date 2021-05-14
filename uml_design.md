@@ -1,3 +1,3 @@
 # UML diagram
 
-![alt text](Images/uml_dessign.png "")
+![Picture](Images/uml_dessign.png)
