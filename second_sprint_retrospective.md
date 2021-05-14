@@ -1,3 +1,17 @@
+## Retrospective Overview 
+
+| Team Member  | Issue Found  |  
+|---|---|
+| Tiberiu  | Error en l'apartat de notificacions |   
+| Sergi |  La pàgina de detall del "Llibre a revisar" no funciona correctament |
+
+## Restrospective Actions
+
+| Action  | Description |  
+|---|---|
+| Action 1 | Revisar els fitxers relacionats amb les notificacions |   
+| Action 2 | Revisar els fitxers relacionats amb la pàgina de detall del llibre |
+
 ## Work Scheduled/Performed
 
 | Action  | Brief Description  | Completed  
