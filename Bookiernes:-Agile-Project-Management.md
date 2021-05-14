@@ -8,24 +8,24 @@
 
 # Weekly Meeting
 
-[Weekly Meeting: 02/04/2021](weekly_meeting_02042021)
+[Weekly Meeting: 02/04/2021](weekly_meeting_02_04_2021)
 
-[Weekly Meeting: 09/04/2021](weekly_meeting_02042021)
+[Weekly Meeting: 09/04/2021](weekly_meeting_9_04_2021)
 
-[Weekly Meeting: 16/04/2021](weekly_meeting_02042021)
+[Weekly Meeting: 16/04/2021](weekly_meeting_16_04_2021)
 
-[Weekly Meeting: 23/04/2021](weekly_meeting_02042021)
+[Weekly Meeting: 23/04/2021](weekly_meeting_23_04_2021)
 
-[Weekly Meeting: 30/04/2021](weekly_meeting_02042021)
+[Weekly Meeting: 30/04/2021](weekly_meeting_30_04_2021)
 
-[Weekly Meeting: 07/05/2021](weekly_meeting_02042021)
+[Weekly Meeting: 07/05/2021](weekly_meeting_07_05_2021)
 
-[Weekly Meeting: 14/05/2021](weekly_meeting_02042021)
+[Weekly Meeting: 14/05/2021](weekly_meeting_14_05_2021)
 
-[Weekly Meeting: 21/05/2021](weekly_meeting_02042021)
+[Weekly Meeting: 21/05/2021](weekly_meeting_21_05_2021)
 
-[Weekly Meeting: 28/05/2021](weekly_meeting_02042021)
+[Weekly Meeting: 28/05/2021](weekly_meeting_28_05_2021)
 
-[Weekly Meeting: 04/06/2021](weekly_meeting_02042021)
+[Weekly Meeting: 04/06/2021](weekly_meeting_04_06_2021)
 
 # Documentation
