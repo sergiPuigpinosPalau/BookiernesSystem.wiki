@@ -30,6 +30,6 @@
 
 # Documentation
 
-[UML dessign](uml_design)
+[UML diagram](uml_diagram)
 
 [Context diagram](context_diagram)
