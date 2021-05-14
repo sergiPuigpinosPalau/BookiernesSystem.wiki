@@ -1,6 +1,6 @@
 # Problems
 
-| Problem | Description  |  
+| Issues | Description  |  
 |---|---|
 | P1 | El editor no es pot _sing in_ en l'aplicació |   
 | P2 | Les notificacions no redirecciones a la pàgina corresponent |
@@ -8,7 +8,7 @@
 
 # Tasks
 
-| Problem | Team member | Action |
+| Issues | Team member | Action |
 |---|---|---|
 | P1 | Jordi | Revisar l'arxiu models.py |
 | P2 | Tiberiu | Revisar el codi |
