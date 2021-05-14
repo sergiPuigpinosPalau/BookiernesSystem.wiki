@@ -1,3 +1,3 @@
 # UML diagram
 
-![](https://upload.wikimedia.org/wikipedia/commons/e/e6/Dogecoin_Logos.png)
+![](<a href="https://ibb.co/rvQxgxt"><img src="https://i.ibb.co/1b0r3rn/contect-diagram.png" alt="contect-diagram" border="0"></a>)
