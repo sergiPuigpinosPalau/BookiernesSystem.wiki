@@ -4,10 +4,12 @@
 |---|---|
 | P1 | El editor no es pot _sing in_ en l'aplicació |   
 | P2 | Les notificacions no redirecciones a la pàgina corresponent |
+| P3 | Contactar amb el editor editor principal i demanar informació sobre els passos per editor un llibre |
 
 # Tasks
 
-| Problem | Description  |  
+| Problem | Team member | Action |
 |---|---|
-| P1 | El editor no es pot _sing in_ en l'aplicació |   
-| P2 | Les notificacions no redirecciones a la pàgina corresponent |
+| P1 | Jordi | Revisar l'arxiu models.py |
+| P2 | Tiberiu | Revisar el codi |
+| P3 | Roger | Enviar correu electrònic a l'editor principal |
