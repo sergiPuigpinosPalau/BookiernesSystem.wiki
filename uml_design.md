@@ -1,1 +1,3 @@
-![alt text](uml_dessign.png "Title")
+# UML diagram
+
+![alt text](uml_dessign.png "")
