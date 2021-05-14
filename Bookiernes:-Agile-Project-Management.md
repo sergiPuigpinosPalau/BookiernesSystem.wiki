@@ -8,7 +8,7 @@
 
 [Sprint 3: 19/05/2021 - 02/06/2021](third_sprint_retrospective)
 
-# Weekly Meeting
+## Weekly Meeting
 
 [Weekly Meeting: 02/04/2021](weekly_meeting_02_04_2021)
 
@@ -30,7 +30,7 @@
 
 [Weekly Meeting: 04/06/2021](weekly_meeting_04_06_2021)
 
-# Documentation
+## Documentation
 
 [UML diagram](uml_diagram)
 
