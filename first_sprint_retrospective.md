@@ -4,6 +4,9 @@
 |---|---|
 | Tiberiu  | Error en l'apartat de notificacions |   
 | Sergi |  La pàgina de detall del "Llibre a revisar" no funciona correctament |
+| Jordi  | Error en l'apartat de notificacions |   
+| Roger |  La pàgina de detall del "Llibre a revisar" no funciona correctament |
+| José |  La pàgina de detall del "Llibre a revisar" no funciona correctament |
 
 ## Restrospective Actions
 
