@@ -9,7 +9,7 @@
 # Tasks
 
 | Problem | Team member | Action |
-|---|---|
+|---|---|---|
 | P1 | Jordi | Revisar l'arxiu models.py |
 | P2 | Tiberiu | Revisar el codi |
 | P3 | Roger | Enviar correu electrònic a l'editor principal |
