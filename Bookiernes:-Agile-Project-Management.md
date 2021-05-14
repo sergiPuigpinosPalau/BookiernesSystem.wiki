@@ -1,6 +1,6 @@
 # Bookiernes: Agile Project Management
 
-# Sprint Planning
+##  Sprint Planning
 
 [Sprint 1: 23/03/2021 - 13/04/2021](first_sprint_retrospective)
 
