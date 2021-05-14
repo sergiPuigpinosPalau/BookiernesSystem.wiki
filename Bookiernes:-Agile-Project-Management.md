@@ -29,3 +29,7 @@
 [Weekly Meeting: 04/06/2021](weekly_meeting_04_06_2021)
 
 # Documentation
+
+[UML dessign](uml_design)
+
+[Context diagram](context_diagram)
