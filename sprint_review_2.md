@@ -11,15 +11,13 @@
 
 <a href="https://ibb.co/CMMKQMt"><img src="https://i.ibb.co/z77VZ75/sprint-2-retrospective.png" alt="sprint-2-retrospective" border="0"></a>
 
-El que he.........
+Com a Scrum Master, m'agradaria disculpar-me, ja que a la meitat del Sprint ens vam oblidar de mantenir actualitzat l'estat de les diferents qüestions. És per això que podeu observar grans lapsos de temps sense cap variació del percentatge de treball realitzat.
+
+En segon lloc, a més de la primera observació, també podem veure que hem complert les expectatives del nostre flux de treball en el termini previst en aquest segon sprint.
 
 
 ## Burn-up (Velocity) Graph
-*Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
-
-[IMAGE GOES HERE]
-
-[DESCRIPTION GOES HERE]
+Respecte al Burn-up, volíem implementar el "Release Report" que pot proporcionar la mateixa plataforma de Zenhub, però donat que no teniem cap release determinat prèviament aquest no s'ha pogut realitzar. Es tindrà en consideració en el tercer sprint.
 
 ## Client Improvements 
 
