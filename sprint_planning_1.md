@@ -12,7 +12,7 @@
 
 ## Spring Planning Overview
 
-![](C:/Users/jordi/Desktop/Github/BookiernesSystem/wiki)
+<a href="https://ibb.co/chV3BBZ"><img src="https://i.ibb.co/gZh922f/sprint-1.png" alt="sprint-1" border="0"></a>
 
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
