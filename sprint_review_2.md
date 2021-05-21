@@ -1,12 +1,11 @@
-# Sprint Review Title (DD-MM-YYYY)
+# Sprint Review 2 (14/04/2021 - 18/05/2021)
 
 ## Work Scheduled/Performed
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Overall Action 1 Title  | Task Description  |   [Yes/No] |
-| Overall Action 2 Title |  Task Description |  [Yes/No] |
-| Overall Action 3 Title |  Task Description |  [Yes/No] |
+| Pàgines dels maquetadors | S'han pensat i esquematitzat totes les pàgines a implementar de l'usuari maquetador | Yes |
+| Pàgines dels IT |  S'han pensat i esquematitzat totes les pàgines a implementar de l'usuari IT | Yes |
 
 ## Burn-down Graph
 
@@ -28,6 +27,5 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Client Improvement Action 1 | Task Description  |  
-| Client Improvement Action 2  |  Task Description | 
-| Client Improvement Action 3  |  Task Description | 
+| Creació d'una pàgina d'inici| S'ha decidit crear una pàgina d'inici |  
+| Notificacions millorades |  S'ha de millorar l'apartat de notificacions |  
