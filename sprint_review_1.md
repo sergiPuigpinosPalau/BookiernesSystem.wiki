@@ -7,22 +7,6 @@
 | Pàgines del escriptor |  S'han observat i realitzat amb el client totes les pàgines del escriptor | Si |
 | Pàgines del editor |  S'han observat i realitzat amb el client totes les pàgines del editor | Si |
 
-## Burn-down Graph
-
-*Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
-
-[IMAGE GOES HERE]
-
-[DESCRIPTION GOES HERE]
-
-
-## Brun-up (Velocity) Graph
-*Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
-
-[IMAGE GOES HERE]
-
-[DESCRIPTION GOES HERE]
-
 ## Client Improvements 
 
 For the conclusions we need to reflect improvement points reflected by our customer. 
