@@ -12,7 +12,7 @@
 
 ## Spring Planning Overview
 
-*Here you need to include a picture of the Spring Planning in the model Kanban*
+![](C:/Users/jordi/Desktop/Github/BookiernesSystem/wiki)
 
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
