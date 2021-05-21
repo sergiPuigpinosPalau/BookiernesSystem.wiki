@@ -26,4 +26,4 @@ For the conclusions we need to reflect improvement points reflected by our custo
 | Client Improvement  | Description |  
 |---|---|
 | Creació d'una pàgina d'inici| S'ha decidit crear una pàgina d'inici |  
-| Notificacions millorades |  S'ha de millorar l'apartat de notificacions |  
+| Millorar notificacions |  S'ha de millorar l'apartat de notificacions |  
