@@ -4,9 +4,8 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Overall Action 1 Title  | Task Description  |   [Yes/No] |
-| Overall Action 2 Title |  Task Description |  [Yes/No] |
-| Overall Action 3 Title |  Task Description |  [Yes/No] |
+| Pàgines del escriptor |  S'han observat i realitzat amb el client totes les pàgines del escriptor | Si |
+| Pàgines del editor |  S'han observat i realitzat amb el client totes les pàgines del editor | Si |
 
 ## Burn-down Graph
 
@@ -30,6 +29,7 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Client Improvement Action 1 | Task Description  |  
-| Client Improvement Action 2  |  Task Description | 
-| Client Improvement Action 3  |  Task Description | 
+| Contador quants dies que porta un llibre sense assignar | Per a l'escriptor estaria bé que en les taules dels llibres que es mostri quants dies han passat sense que tingui un editor assignat. |  
+| Pàgina de inici  |  Creació d'una pàgina de inici de la empresa  |
+| Afegir filtre de ordenació | Fer possible el filtrar/ordenar les llistes dels llibres |
+| Arreglar un error | Arreglar el bugg de las notificaciones |
