@@ -19,9 +19,9 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Desription  |  
 |---|---|
-| Sergi Puigpinós  | Task description |
-| Jordi Lazo |  Task description |
-| Tiberiu Paiu |  Task description |
-| José Ramón |  Task description | 
-| Xavier Loncà | Task description | 
-| Roger Larriba | Task description | 
+| Sergi Puigpinós  | L'editor voldria ser notificat quan un maquetador entrega les imatges demanades |
+| Jordi Lazo | El usuari vol saber quan s'ha produït un canvi |
+| Tiberiu Paiu |  L'empresa vol poder donar accés als treballadors a les seves funcionalitats (rol) |
+| José Ramón |  L'editor vol poder enviar l’arxiu maquetat | 
+| Xavier Loncà | El maquetador principal ha d'assignar les sol·licituds de maquetació | 
+| Roger Larriba | Mostrar a l'editor les modificacions de l'escriptor | 
