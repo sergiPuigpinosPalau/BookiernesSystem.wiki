@@ -4,25 +4,25 @@
 
 [Sprint Planning 1: 23/03/2021 - 13/04/2021](sprint_planning_1)
 
-[Sprint Planning 2: 14/04/2021 - 18/05/2021](second_sprint_retrospective)
+[Sprint Planning 2: 14/04/2021 - 18/05/2021](sprint_planning_2)
 
-[Sprint Planning 3: 19/05/2021 - 04/06/2021](third_sprint_retrospective)
+[Sprint Planning 3: 19/05/2021 - 04/06/2021](sprint_planning_3)
 
 ##  Sprint Review
 
-[Sprint Review 1: 23/03/2021 - 13/04/2021](first_sprint_retrospective)
+[Sprint Review 1: 23/03/2021 - 13/04/2021](sprint_review_1)
 
-[Sprint Review 2: 14/04/2021 - 18/05/2021](second_sprint_retrospective)
+[Sprint Review 2: 14/04/2021 - 18/05/2021](sprint_review_2)
 
-[Sprint Review 3: 19/05/2021 - 04/06/2021](third_sprint_retrospective)
+[Sprint Review 3: 19/05/2021 - 04/06/2021](sprint_review_3)
 
 ##  Sprint Prospective
 
-[Sprint Retrospective 1: 23/03/2021 - 13/04/2021](first_sprint_retrospective)
+[Sprint Retrospective 1: 23/03/2021 - 13/04/2021](sprint_retrospective_1)
 
-[Sprint Retrospective 2: 14/04/2021 - 18/05/2021](second_sprint_retrospective)
+[Sprint Retrospective 2: 14/04/2021 - 18/05/2021](sprint_retrospective_2)
 
-[Sprint Retrospective 3: 19/05/2021 - 04/06/2021](third_sprint_retrospective)
+[Sprint Retrospective 3: 19/05/2021 - 04/06/2021](sprint_retrospective_3)
 
 ## Weekly Meeting
 
