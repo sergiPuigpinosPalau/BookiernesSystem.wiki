@@ -4,8 +4,8 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Pàgines dels maquetadors | S'han pensat i esquematitzat totes les pàgines a implementar de l'usuari maquetador | Yes |
-| Pàgines dels IT |  S'han pensat i esquematitzat totes les pàgines a implementar de l'usuari IT | Yes |
+| Pàgines del departament de maquetació| S'han pensat i esquematitzat totes les pàgines a implementar de l'usuari maquetador | Yes |
+| Pàgines del departament IT |  S'han pensat i esquematitzat totes les pàgines a implementar de l'usuari IT | Yes |
 
 ## Burn-down Graph
 
