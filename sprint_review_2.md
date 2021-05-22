@@ -27,3 +27,4 @@ For the conclusions we need to reflect improvement points reflected by our custo
 |---|---|
 | Creació d'una pàgina d'inici| S'ha decidit crear una pàgina d'inici |  
 | Millorar notificacions |  S'ha de millorar l'apartat de notificacions |  
+| Rectificar botons |  S'ha de millorar el disseny i estructura d'alguns botons |  
