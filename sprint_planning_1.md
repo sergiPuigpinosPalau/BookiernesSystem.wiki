@@ -5,7 +5,7 @@
 | Sergi Puigpinós  | Full stack Developer |
 | Jordi Lazo |  Front-end Developer |
 | Tiberiu Paiu |  Senior Engineer |
-| José Ramón |  Project Manager | 
+| José Ramón Noguero |  Project Manager | 
 | Xavier Loncà |  Back-end Developer | 
 | Roger Larriba |  Scrum Master |
 
@@ -22,6 +22,6 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 | Sergi Puigpinós  | L'editor voldria ser notificat quan un maquetador entrega les imatges demanades |
 | Jordi Lazo | El usuari vol saber quan s'ha produït un canvi |
 | Tiberiu Paiu |  L'empresa vol poder donar accés als treballadors a les seves funcionalitats (rol) |
-| José Ramón |  L'editor vol poder enviar l’arxiu maquetat | 
+| José Ramón Noguero |  L'editor vol poder enviar l’arxiu maquetat | 
 | Xavier Loncà | El maquetador principal ha d'assignar les sol·licituds de maquetació | 
 | Roger Larriba | Mostrar a l'editor les modificacions de l'escriptor | 
