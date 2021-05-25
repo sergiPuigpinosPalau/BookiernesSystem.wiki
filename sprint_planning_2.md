@@ -5,7 +5,7 @@
 | Sergi Puigpinós  | Full stack Developer |
 | Jordi Lazo |  Front-end Developer |
 | Tiberiu Paiu |  Senior Engineer |
-| José Ramón |  Project Manager | 
+| José Ramón Noguero |  Project Manager | 
 | Xavier Loncà |  Back-end Developer | 
 | Roger Larriba |  Scrum Master |
 
