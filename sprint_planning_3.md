@@ -19,9 +19,9 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Description  |  
 |---|---|
-| Sergi Puigpinós  | L'editor voldria enviar l'arxiu previ a la maquetació d'un llibre |
-| Jordi Lazo | El maquetador voldria poder adjuntar l’arxiu de la maquetació acabada a la mateixa petició. |
-| Tiberiu Paiu | L'usuari voldria que si no se'n recorda del password, pugui accedir amb una proveïda per un administrador. |
-| José Ramón Noguero | El maquetador vol entregar les imatges que li han sol·licitat. | 
-| Xavier Loncà | El maquetador voldria poder descarregar l’arxiu previ a maquetació des de la mateixa petició. | 
-| Roger Larriba | Establir peticions d'imatges per part de l'editor | 
+| Sergi Puigpinós  | Traducció llibres (3.0.1) + Pagament subscripcions (3.2.1) |
+| Jordi Lazo | Traducció Llibres (3.0.1) + Pàgina Inicial de Bookernies |
+| Tiberiu Paiu | Filtratge de llibres (3.1.2) + Cerca de llibres (3.1.3) + Pagament subscripcions (3.2.1) |
+| José Ramón Noguero | Visualització llibres cercats (3.1.1) + Accés usuaris (3.3.1) | 
+| Xavier Loncà | Canvis respecte al 2n Sprint + Accés usuaris (3.3.1) | 
+| Roger Larriba | Visualització llibres seleccionats per part d'un lector (3.1.4) + Visualització llibres seleccionats per part d'un subscriptor (3.4.1) | 
