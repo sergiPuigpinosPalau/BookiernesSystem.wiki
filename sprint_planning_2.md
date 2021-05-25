@@ -22,6 +22,6 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 | Sergi Puigpinós  | L'editor voldria enviar l'arxiu previ a la maquetació d'un llibre |
 | Jordi Lazo | El maquetador voldria poder adjuntar l’arxiu de la maquetació acabada a la mateixa petició. |
 | Tiberiu Paiu | L'usuari voldria que si no se'n recorda del password, pugui accedir amb una proveïda per un administrador. |
-| José Ramón | El maquetador vol entregar les imatges que li han sol·licitat. | 
+| José Ramón Noguero | El maquetador vol entregar les imatges que li han sol·licitat. | 
 | Xavier Loncà | El maquetador voldria poder descarregar l’arxiu previ a maquetació des de la mateixa petició. | 
 | Roger Larriba | Establir peticions d'imatges per part de l'editor | 
