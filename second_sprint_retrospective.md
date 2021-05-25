@@ -5,7 +5,7 @@
 | Tiberiu  | Error en l'apartat de notificacions |   
 | Sergi |  La pàgina de detall del "Llibre a revisar" no funciona correctament |
 | Jordi |  La pàgina de detall del "Llibre a revisar" no funciona correctament |
-| José |  La pàgina de detall del "Llibre a revisar" no funciona correctament |
+| José Ramón |  La pàgina de detall del "Llibre a revisar" no funciona correctament |
 | Xavier |  La pàgina de detall del "Llibre a revisar" no funciona correctament |
 | Roger |  La pàgina de detall del "Llibre a revisar" no funciona correctament |
 
