@@ -6,7 +6,7 @@
 
 [Sprint Planning 2: 14/04/2021 - 18/05/2021](sprint_planning_2)
 
-[Sprint Planning 3: 19/05/2021 - 04/06/2021](sprint_planning_3)
+[Sprint Planning 3: 21/05/2021 - 14/06/2021](sprint_planning_3)
 
 ##  Sprint Review
 
