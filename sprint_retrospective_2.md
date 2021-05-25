@@ -6,7 +6,7 @@
 | Sergi |  Disseny incorrecte d'alguns botons |
 | Jordi  | Error en l'apartat de notificacions |   
 | Roger |  Manca de pantalla d'inici |
-| José |  Disseny incorrecte d'alguns botons |
+| José Ramón |  Disseny incorrecte d'alguns botons |
 | Xavier |  Manca de pantalla d'inici |
 
 ## Restrospective Actions
