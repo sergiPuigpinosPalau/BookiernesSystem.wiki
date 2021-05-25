@@ -14,7 +14,7 @@
 
 [Sprint Review 2: 14/04/2021 - 18/05/2021](sprint_review_2)
 
-[Sprint Review 3: 19/05/2021 - 04/06/2021](sprint_review_3)
+[Sprint Review 3: 21/05/2021 - 14/06/2021](sprint_review_3)
 
 ##  Sprint Prospective
 
@@ -22,7 +22,7 @@
 
 [Sprint Retrospective 2: 14/04/2021 - 18/05/2021](sprint_retrospective_2)
 
-[Sprint Retrospective 3: 19/05/2021 - 04/06/2021](sprint_retrospective_3)
+[Sprint Retrospective 3: 21/05/2021 - 14/06/2021](sprint_retrospective_3)
 
 ## Weekly Meeting
 
@@ -45,6 +45,8 @@
 [Weekly Meeting: 28/05/2021](weekly_meeting_28_05_2021)
 
 [Weekly Meeting: 04/06/2021](weekly_meeting_04_06_2021)
+
+[Weekly Meeting: 04/06/2021](weekly_meeting_11_06_2021)
 
 ## Documentation
 
