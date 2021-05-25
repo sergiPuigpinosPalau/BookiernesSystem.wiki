@@ -1,4 +1,4 @@
-# Sprint Planning 2 (14/04/2021 - 18/05/2021)
+# Sprint Planning 3 (21/04/2021 - 14/06/2021)
 
 | Assistant  | Role  |  
 |---|---|
