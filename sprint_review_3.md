@@ -23,6 +23,5 @@ In these graphs (Burn-down and Burn-up) you'll be able to observe that for a sub
 
 | Client Improvement  | Description |  
 |---|---|
-|  |   |  
-|  |   |  
-|  |   | 
+| Buttons Disposition | Improve the disposition of the buttons in various pages. |  
+| Landing Page's Titles | Adapt the different tittles to their categories in the landing page. |  
