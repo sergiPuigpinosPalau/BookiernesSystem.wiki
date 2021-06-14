@@ -11,9 +11,11 @@
 ## Burn-down Graph
 In these graphs (Burn-down and Burn-up) you'll be able to observe that for a substancial period we didn't get to move along mainly due to that the team didn't remember to update our tasks' status and all of our employees had to also focus on some personal studies matters.
 
-<a><img src="https://gyazo.com/dd86b9428c04c0a9c0dec3e04b58feb9" alt="sprint-3-burndownd" border="0"></a>
+<a href="https://gyazo.com/dd86b9428c04c0a9c0dec3e04b58feb9"><img src="https://i.gyazo.com/dd86b9428c04c0a9c0dec3e04b58feb9.png" alt="sprint-3-burndownd" border="0"></a>
 
 ## Burn-up (Velocity) Graph
+
+<a href="https://gyazo.com/6bf8d51f425dbbb66cd05c995098659f"><img src="https://i.gyazo.com/6bf8d51f425dbbb66cd05c995098659f.png" alt="sprint-3-release" border="0"></a>
 
 ## Client Improvements 
 
